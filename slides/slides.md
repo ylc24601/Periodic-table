@@ -319,9 +319,9 @@ class: board
 </div>
 
 <div class="pair-demo">
-  <CompoundCard v-click f="NaCl" />
-  <CompoundCard v-click f="H₂O" />
-  <CompoundCard v-click f="AuCu" />
+  <div v-click class="pair-click"><CompoundCard f="NaCl" /></div>
+  <div v-click class="pair-click"><CompoundCard f="H₂O" /></div>
+  <div v-click class="pair-click"><CompoundCard f="AuCu" /></div>
 </div>
 
 <div class="pair-note" v-click>
@@ -332,6 +332,7 @@ class: board
 .pair-principle { font-size: 15px; color: rgba(240,237,228,.75); margin: 4px 0 18px; }
 .pair-principle b { color: #f0a840; }
 .pair-demo { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.pair-click { min-width: 0; }
 .pair-note {
   margin-top: 18px; text-align: center; font-size: 14px;
   color: rgba(240,237,228,.7);
