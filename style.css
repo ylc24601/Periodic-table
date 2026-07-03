@@ -88,6 +88,15 @@ body {
   gap: 5px;
 }
 
+.sw-slides {
+  background: linear-gradient(135deg, #1c2340, #4EC8B0) !important;
+  color: #fff !important;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+}
+
 /* ── PAGE ── */
 #page {
   min-height: 100vh;
