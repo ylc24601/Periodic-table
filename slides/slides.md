@@ -394,9 +394,39 @@ class: board
 </div>
 <div class="poster-sketch">
   <div class="sketch-cell">
-    <div class="sketch-f">NaCl</div>
-    <div class="sketch-card"><span class="sketch-tape"></span>周姊妹</div>
-    <div class="sketch-card sc2"><span class="sketch-tape"></span>陳弟兄</div>
+    <div class="sketch-head">
+      <div class="sketch-f">NaCl</div>
+      <div class="sketch-pun">氯接鈉 ＝ 接納</div>
+    </div>
+    <div class="sketch-lines"></div>
+    <div class="mini-card mini-na">
+      <span class="sketch-tape"></span>
+      <div class="mini-hero">
+        <span class="mini-no">11</span><span class="mini-zh">鈉</span>
+        <div class="mini-sym">Na</div>
+        <div class="mini-eng">Sodium</div>
+      </div>
+      <div class="mini-body">
+        <div class="mini-pill">行動型</div>
+        <div class="mini-bar"></div>
+        <div class="mini-title">直率衝動的<br>開拓者</div>
+      </div>
+      <div class="mini-name">周姊妹</div>
+    </div>
+    <div class="mini-card mini-cl">
+      <span class="sketch-tape"></span>
+      <div class="mini-hero">
+        <span class="mini-no">17</span><span class="mini-zh">氯</span>
+        <div class="mini-sym">Cl</div>
+        <div class="mini-eng">Chlorine</div>
+      </div>
+      <div class="mini-body">
+        <div class="mini-pill">穩定型</div>
+        <div class="mini-bar"></div>
+        <div class="mini-title">真理聖潔的<br>守望者</div>
+      </div>
+      <div class="mini-name">陳弟兄</div>
+    </div>
   </div>
   <div class="sketch-caption">↑ 浮貼示意：膠帶黏上緣，卡片可掀開</div>
 </div>
@@ -407,20 +437,100 @@ class: board
 .hl2 { color: #2a9880; }
 .poster-sketch { display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .sketch-cell {
-  width: 220px; background: #1c2340; border-radius: 12px;
-  padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 10px;
+  position: relative;
+  width: 268px; height: 294px;
+  background: #efe5c8; border: 2px solid #d2bd83; border-radius: 7px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.12);
+  overflow: hidden;
 }
-.sketch-f { font: 900 22px 'Varela Round','Nunito',sans-serif; color: #f0ede4; }
-.sketch-card {
-  position: relative; background: #fff; border-radius: 8px;
-  padding: 18px 12px 10px; font-size: 13px; color: #4a443c;
-  box-shadow: 0 3px 8px rgba(0,0,0,.25);
-  transform: rotate(-2deg);
+.sketch-head {
+  background: #1c2340; color: #f0ede4;
+  border-top: 4px solid #f0a840;
+  padding: 10px 12px 9px;
+  text-align: center;
 }
-.sc2 { transform: rotate(1.5deg); }
+.sketch-f { font: 900 25px/1 'Varela Round','Nunito',sans-serif; color: #f0ede4; }
+.sketch-pun { margin-top: 4px; font: 700 11px 'Noto Serif TC',serif; color: #f0a840; }
+.sketch-lines {
+  position: absolute; left: 13px; right: 13px; top: 74px; bottom: 14px;
+  border-radius: 4px;
+  background: repeating-linear-gradient(#d8cfb8 0 1px, transparent 1px 8px);
+  opacity: .7;
+}
+.mini-card {
+  position: absolute;
+  width: 102px; height: 142px;
+  background: #fff; border: 1px solid #e0dacf; border-radius: 7px;
+  overflow: visible;
+  box-shadow: 2px 6px 12px rgba(0,0,0,.22);
+  transform-origin: top center;
+}
+.mini-na {
+  left: 34px; top: 105px;
+  --c:#FF7F6B; --deep:#E05A44; --pale:#FFF0ED;
+  transform: rotate(-4deg);
+}
+.mini-cl {
+  right: 31px; top: 118px;
+  --c:#8AAEE0; --deep:#4A78C0; --pale:#EEF3FC;
+  transform: rotate(3deg);
+}
+.mini-hero {
+  position: relative; height: 54%;
+  background: linear-gradient(155deg,var(--c),var(--deep));
+  border-radius: 6px 6px 0 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.mini-no, .mini-zh {
+  position: absolute; top: 6px;
+  font: 300 9px 'Varela Round','Nunito',sans-serif;
+  color: rgba(255,255,255,.75);
+}
+.mini-no { left: 7px; }
+.mini-zh { right: 7px; font-family:'Noto Sans TC',sans-serif; color: rgba(255,255,255,.9); }
+.mini-sym {
+  font: 900 32px/1 'Varela Round','Nunito',sans-serif;
+  color: #fff; text-shadow: 0 2px 7px rgba(0,0,0,.18);
+}
+.mini-eng {
+  margin-top: 2px;
+  font: 300 7px 'Varela Round','Nunito',sans-serif;
+  letter-spacing: .1em; color: rgba(255,255,255,.74);
+}
+.mini-body {
+  height: 46%;
+  background: #fff;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 7px 6px 5px;
+  border-radius: 0 0 6px 6px;
+}
+.mini-pill {
+  padding: 2px 8px; border-radius: 10px;
+  background: var(--pale); color: var(--deep);
+  font: 600 7px 'Noto Sans TC',sans-serif;
+}
+.mini-bar {
+  width: 20px; height: 2px; border-radius: 2px;
+  background: var(--c); margin: 5px 0 4px;
+}
+.mini-title {
+  text-align: center;
+  font: 700 9px/1.35 'Noto Serif TC',serif;
+  color: #2a2420;
+}
+.mini-name {
+  position: absolute; left: 50%; bottom: -18px; transform: translateX(-50%);
+  padding: 2px 8px; border-radius: 999px;
+  background: rgba(255,255,255,.92); color: #4a443c;
+  border: 1px solid #e0dacf;
+  font: 700 9px 'Noto Sans TC',sans-serif;
+  white-space: nowrap;
+}
 .sketch-tape {
-  position: absolute; top: -7px; left: 50%; transform: translateX(-50%) rotate(-1deg);
-  width: 58px; height: 14px; background: rgba(240,168,64,.55); border-radius: 2px;
+  position: absolute; top: -7px; left: 50%; z-index: 2;
+  transform: translateX(-50%) rotate(-1deg);
+  width: 48px; height: 13px;
+  background: rgba(251,238,195,.92); border: 1px solid #e3cf86; border-radius: 2px;
 }
 .sketch-caption { margin-top: 12px; font-size: 12px; color: #8c8377; }
 </style>
