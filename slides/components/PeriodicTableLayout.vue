@@ -68,7 +68,6 @@ function tileStyle(item) {
             <span>{{ elemBySym[item[1]].zh }}</span>
           </div>
           <div class="pt-symbol">{{ item[1] }}</div>
-          <div class="pt-type">{{ META[elemBySym[item[1]].type].name }}</div>
         </template>
         <template v-else>
           <span class="pt-ghost-no">{{ item[0] }}</span>
@@ -181,14 +180,6 @@ function tileStyle(item) {
   font: 900 18px/1 'Varela Round', 'Nunito', sans-serif;
   color: #fff;
   text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-}
-
-.pt-type {
-  overflow: hidden;
-  text-align: center;
-  white-space: nowrap;
-  font: 700 7px/1 'Noto Sans TC', sans-serif;
-  color: rgba(255, 255, 255, 0.82);
 }
 
 .pt-ghost-no {
