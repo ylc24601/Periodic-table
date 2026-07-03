@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "slidev --open",
+    "dev": "CHOKIDAR_USEPOLLING=true slidev --port 3030 --open",
     "build": "slidev build",
     "export": "slidev export"
   },
