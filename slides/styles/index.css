@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@400;600;700;900&family=Varela+Round&family=Nunito:wght@300;400;600;700;800;900&display=swap');
+
+:root {
+  --action-main: #FF7F6B;
+  --action-deep: #E05A44;
+  --action-pale: #FFF0ED;
+  --struct-main: #F0A840;
+  --struct-deep: #C07820;
+  --struct-pale: #FFF8EC;
+  --rel-main: #4EC8B0;
+  --rel-deep: #2A9880;
+  --rel-pale: #EDFAF7;
+  --stab-main: #8AAEE0;
+  --stab-deep: #4A78C0;
+  --stab-pale: #EEF3FC;
+  --board: #1c2340;
+  --board-text: #f0ede4;
+}
+
+/* 預設頁：溫暖米色＋點陣格（與活動網頁一致的「團契空間」） */
+.slidev-layout {
+  font-family: 'Noto Sans TC', sans-serif;
+  color: #2A2420;
+  background: radial-gradient(circle, #dad3c6 1px, transparent 1px) 0 0 / 22px 22px, #f5f3ef;
+}
+
+/* 深海軍藍「實驗室」頁：加 class: board 於投影片 frontmatter */
+.slidev-layout.board {
+  background: var(--board);
+  color: var(--board-text);
+}
+.slidev-layout.board h1,
+.slidev-layout.board h2 {
+  color: var(--board-text);
+}
+
+.slidev-layout h1,
+.slidev-layout h2 {
+  font-family: 'Noto Serif TC', serif;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #2A2420;
+}
+.slidev-layout h1 {
+  font-size: 1.9rem;
+  margin-bottom: 0.6rem;
+}
+
+.slidev-layout b, .slidev-layout strong { color: inherit; }
+
+/* 右上角時間徽章：預設隱藏；想顯示時把下面這行 display:none 刪掉即可 */
+.time-badge { display: none; }
+
+/* Slidev 內建跳頁對話框（按 g 開啟）的修正：
+   關閉狀態（class 含 -top-20）只是上移 80px，底下的投影片清單仍垂進畫面右上角，
+   因此關閉狀態整個隱藏；開啟時 Slidev 會把 -top-20 換成 top-5，即恢復顯示 */
+#slidev-goto-dialog[class*="-top-20"] { display: none; }
+
+.time-badge {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font: 700 13px 'Varela Round', 'Nunito', sans-serif;
+  letter-spacing: 0.05em;
+  color: #8c8377;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid #e2dcd0;
+  border-radius: 999px;
+  padding: 4px 13px;
+}
+.board .time-badge {
+  color: rgba(240, 237, 228, 0.7);
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* 四型色點 */
+.dot {
+  display: inline-block;
+  width: 11px; height: 11px;
+  border-radius: 4px;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+
+/* 經文樣式 */
+.verse {
+  font-family: 'Noto Serif TC', serif;
+  color: #6b6358;
+  line-height: 1.9;
+}
+.verse .ref { font-size: 0.75em; color: #a89f92; }
+
+/* 表格微調 */
+.slidev-layout table { font-size: 0.82em; }
+.slidev-layout td, .slidev-layout th { padding: 0.32em 0.8em; }
